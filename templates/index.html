@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Data Entry</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+        .form-container { background: white; max-width: 700px; margin: 0 auto; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #333; border-bottom: 2px solid #333; padding-bottom: 10px; }
+        label { font-weight: bold; display: block; margin-top: 15px; color: #333; font-size: 14px; }
+        input, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 5px; }
+        button { width: 100%; padding: 15px; background: #333; color: white; border: none; margin-top: 30px; cursor: pointer; font-size: 16px; font-weight: bold; }
+        button:hover { background: #000; }
+        .section-tag { background: #eee; padding: 5px; margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>RESUME DETAILS</h2>
+        <form action="/generate" method="post">
+            <label>FULL NAME:</label>
+            <input type="text" name="name" placeholder="Suhail Khan" required>
+            
+            <label>EMAIL ADDRESS:</label>
+            <input type="email" name="email" required>
+            
+            <label>PHONE NUMBER:</label>
+            <input type="text" name="phone" required>
+
+            <label>CAREER OBJECTIVE:</label>
+            <textarea name="about" rows="2"></textarea>
+
+            <div class="section-tag">ACADEMIC QUALIFICATION</div>
+            <div class="grid-3">
+                <label>Qualification</label><label>Board/Uni</label><label>Year</label><label>Per %</label>
+                <input type="text" name="q1" value="BCA"> <input type="text" name="u1"> <input type="text" name="y1"> <input type="text" name="p1">
+                <input type="text" name="q2" value="12th"> <input type="text" name="u2"> <input type="text" name="y2"> <input type="text" name="p2">
+                <input type="text" name="q3" value="10th"> <input type="text" name="u3"> <input type="text" name="y3"> <input type="text" name="p3">
+            </div>
+
+            <label>OTHER QUALIFICATION / SKILLS:</label>
+            <textarea name="skills" rows="3" placeholder="• Basic Knowledge of Computer..."></textarea>
+
+            <label>WORK EXPERIENCE:</label>
+            <input type="text" name="experience" value="Fresher">
+
+            <button type="submit">GENERATE PROFESSIONAL RESUME</button>
+        </form>
+    </div>
+
+    <hr style="margin-top: 20px; border: 0; border-top: 1px solid #ccc;">
+    <p style="text-align: center; color: #666; font-size: 14px;">
+        Developed with ❤️ by <strong>Suhail Khan</strong> | BCA Student
+    </p>
+</body>
+</html>

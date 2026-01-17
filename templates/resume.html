@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume - {{ data.name }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #fff; padding: 40px; }
+        .resume-page { max-width: 850px; margin: 0 auto; border: 1px solid #000; padding: 40px; }
+        .main-title { text-align: center; font-size: 26px; font-weight: bold; margin-bottom: 20px; }
+        .header h1 { margin: 0; font-size: 24px; }
+        .header p { margin: 2px 0; font-size: 14px; }
+        .section-header { 
+            background: #d9d9d9; padding: 5px 10px; font-weight: bold; 
+            border-top: 1.5px solid #000; border-bottom: 1.5px solid #000;
+            margin: 20px 0 10px 0; text-transform: uppercase;
+        }
+        .content { padding: 5px 10px; line-height: 1.5; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        table, th, td { border: 1px solid #000; }
+        th, td { padding: 8px; text-align: left; font-size: 14px; }
+        th { background: #f2f2f2; }
+        .footer { margin-top: 50px; display: flex; justify-content: space-between; }
+        @media print { .btn-print { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="resume-page">
+        <div class="main-title">RESUME</div>
+        <div class="header">
+            <h1>{{ data.name }}</h1>
+            <p>Email: {{ data.email }}</p>
+            <p>Mob No.: {{ data.phone }}</p>
+        </div>
+
+        <div class="section-header">Career Objective</div>
+        <div class="content">{{ data.about }}</div>
+
+        <div class="section-header">Academic Qualification</div>
+        <div class="content">
+            <table>
+                <tr>
+                    <th>S.No.</th><th>Qualification</th><th>University / Board</th><th>Year</th><th>Per %</th>
+                </tr>
+                <tr><td>1</td><td>{{ data.q1 }}</td><td>{{ data.u1 }}</td><td>{{ data.y1 }}</td><td>{{ data.p1 }}</td></tr>
+                <tr><td>2</td><td>{{ data.q2 }}</td><td>{{ data.u2 }}</td><td>{{ data.y2 }}</td><td>{{ data.p2 }}</td></tr>
+                <tr><td>3</td><td>{{ data.q3 }}</td><td>{{ data.u3 }}</td><td>{{ data.y3 }}</td><td>{{ data.p3 }}</td></tr>
+            </table>
+        </div>
+
+        <div class="section-header">Work Experience</div>
+        <div class="content"><ul><li>{{ data.experience }}</li></ul></div>
+
+        <div class="section-header">Other Qualification / Skills</div>
+        <div class="content">{{ data.skills }}</div>
+
+        <div class="section-header">Declaration</div>
+        <div class="content">I hereby declared that the above information given by me is true to best of my Knowledge.</div>
+
+        <div class="footer">
+            <div><strong>Date :</strong></div>
+            <div><strong>({{ data.name }})</strong></div>
+        </div>
+    </div>
+</body>
+</html>
